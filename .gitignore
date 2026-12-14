@@ -1,0 +1,16 @@
+# Local copies embed workflow history and the contents of registered files.
+/DevHub.html
+/DevHub-UI/feed.js
+/DevHub-nhat-ky.md
+/lab-*/
+/local/
+/work/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
