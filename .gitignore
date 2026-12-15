@@ -5,12 +5,50 @@
 /lab-*/
 /local/
 /work/
-*.log
+
+# Project repositories and their group-specific knowledge bases stay local.
+/workspaces/
+
+# Local exports and handover archives can contain private snapshots.
+/tmp/
+/output/
+/build/
+/dist/
+/DevHub-handover-*/
+/DevHub-handover-*.zip
+/*.bundle
+
+# Local environment and signing material. Keep sanitized templates visible.
 .env
 .env.*
 !.env.example
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Editor, OS, and temporary files.
+.idea/
+.vscode/
+.vs/
 .DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.swp
+*~
+
+# Python and JavaScript caches and test output.
 __pycache__/
 *.py[cod]
 .venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+/htmlcov/
+/coverage/
 node_modules/

@@ -11,6 +11,18 @@
 **Giới hạn ghi.** Nhật ký tại đây chỉ dành cho thiết kế DevHub. Từng nhóm dữ liệu dùng sổ riêng trong nơi được phép. Một đầu mối ghi, agent khác gửi mốc qua bàn giao được phép. Nếu bị dừng, chỉ đọc hoặc không lưu được, tôn trọng giới hạn, báo phần chưa lưu và không tính nó là đạt. Không đưa dữ liệu riêng sang nhóm khác. Không tự cài skill, tự mở quyền hay chạy các ví dụ.
 
 
+## Khi làm việc trong workspaces
+
+Mỗi thư mục con trực tiếp của `workspaces/` là một nhóm dữ liệu riêng. Chỉ mở nhóm được giao. Đọc `AGENTS.md` và `knowledge-base/README.md` của nhóm nếu có trước khi chọn repo. Kiểm tra đúng thư mục gốc Git của dự án trước khi ghi. Các lệnh Git chạy ở cấp nhóm có thể tác động đến repo DevHub.
+
+Giữ nhật ký, quy tắc dự án và bằng chứng trong nhóm đó. Không đăng ký tệp trong `workspaces/` lên bảng thiết kế DevHub hoặc đưa chúng vào Git của DevHub. Các quy tắc mở bảng bên dưới chỉ áp dụng cho công việc thiết kế DevHub.
+
+## Trước khi commit hoặc push
+
+Xác nhận đúng gốc Git, nhánh và đích. Chỉ stage từng tệp hoặc phần thay đổi thuộc việc được giao. Không dùng lệnh gom toàn bộ hoặc ép thêm tệp bị bỏ qua. Xem danh sách và nội dung diff đã stage. Nếu phát hiện dữ liệu riêng, tệp phát sinh hoặc thay đổi ngoài phạm vi, dừng và giữ nguyên phần việc của người khác.
+
+Khi được giao push, kiểm tra từng commit sẽ gửi so với đúng nhánh đích, kể cả tệp đã thêm rồi xóa ở commit sau. Chỉ push đúng nhánh được giao. Kiểm tra cả tệp Git đã theo dõi vì `.gitignore` không chặn thay đổi của các tệp đó. Với repo con, dùng quy tắc Git riêng của repo và của nhóm.
+
 ## Mở bảng khi workflow bắt đầu
 
 Trong nhóm thiết kế DevHub, khi được phép ghi, đầu mối chạy `python3 DevHub-UI/hub.py start MÃ "Tiêu đề" --agent "Tên agent"` từ thư mục chứa [bảng theo dõi](DevHub.html) ngay lúc nhận một workflow mới. Thay tham số bằng thông tin thật đã lọc. Lệnh khởi tạo yêu cầu mở giao diện. Dùng `show MÃ` cho lượt đã có nếu cần mở lại. Trên bản clone mới, chạy `python3 setup.py` nếu chưa có dashboard. Mã DH-001 chỉ có trong thư mục thiết kế gốc. Môi trường không mở được thì dùng `--no-open` và đưa liên kết bảng cho Duy.

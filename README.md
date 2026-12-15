@@ -33,4 +33,6 @@ python3 DevHub-UI/lab.py
 
 ## Dữ liệu riêng
 
+Thư mục `workspaces/<nhóm>/` chứa các repo độc lập, hướng dẫn `AGENTS.md` và thư mục `knowledge-base/` của từng nhóm nếu có. Mở đúng repo con khi làm việc với Git. Git của DevHub bỏ qua toàn bộ `workspaces/`, nên clone DevHub sang máy khác sẽ không mang theo các dự án này. Khi sao lưu, giữ riêng từng nhóm và duy trì cấu trúc thư mục. Không đăng ký nội dung các nhóm lên bảng thiết kế.
+
 Git bỏ qua `DevHub.html`, `DevHub-UI/feed.js`, `DevHub-nhat-ky.md` và thư mục bài tập `lab-*/`. Các bản HTML và feed cục bộ có thể chứa toàn bộ nội dung đã đăng ký. Khi chuyển máy, bản clone mới bắt đầu với trang WELCOME. Các mã DH-001, DH-002 và NK trong tài liệu mô tả lịch sử phát triển ở máy gốc. Phiên làm bài đánh giá mù chỉ nhận đầu vào được chỉ định.
